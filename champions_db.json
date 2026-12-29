@@ -1,0 +1,4212 @@
+{
+  "Volibear": {
+    "roles": [
+      "Baron",
+      "Jungle"
+    ],
+    "damage_type": "MIXED",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 1,
+    "dps": 2,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Heartsteel",
+      "Dusk and Dawn",
+      "Warmog's Armor"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Heartsteel",
+      "Plated Steelcaps",
+      "Dusk and Dawn",
+      "Warmog's Armor",
+      "Riftmaker",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Amaranth's Twinguard",
+      "Randuin's Omen",
+      "Frozen Heart",
+      "Thornmail"
+    ]
+  },
+  "Tryndamere": {
+    "roles": [
+      "Baron",
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 1,
+    "crit_threat": 3,
+    "meta_core": [
+      "Blade of the Ruined King",
+      "Stormrazor",
+      "Infinity Edge"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Berserker's Greaves",
+      "Blade of the Ruined King",
+      "Stormrazor",
+      "Infinity Edge",
+      "Lord Dominik's Regard",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Lord Dominik's Regard",
+      "Mortal Reminder",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Serpent's Fang"
+    ]
+  },
+  "Galio": {
+    "roles": [
+      "Mid",
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 2,
+    "dps": 1,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Hollow Radiance",
+      "Unending Despair",
+      "Riftmaker"
+    ],
+    "meta_boots": "Mercury's Treads",
+    "meta_final": [
+      "Mercury's Treads",
+      "Hollow Radiance",
+      "Unending Despair",
+      "Riftmaker",
+      "Thornmail",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Plated Steelcaps",
+      "Amaranth's Twinguard",
+      "Frozen Heart",
+      "Randuin's Omen",
+      "Overgrowth",
+      "Perseverance"
+    ]
+  },
+  "Kai'Sa": {
+    "roles": [
+      "Dragon"
+    ],
+    "damage_type": "MIXED",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 1,
+    "cc": 0,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 2,
+    "meta_core": [
+      "Kraken Slayer",
+      "Guinsoo's Rageblade",
+      "Terminus"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Kraken Slayer",
+      "Berserker's Greaves",
+      "Guinsoo's Rageblade",
+      "Terminus",
+      "Runaan's Hurricane",
+      "Blade of the Ruined King"
+    ],
+    "meta_situational": []
+  },
+  "Senna": {
+    "roles": [
+      "Support",
+      "Dragon"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 2,
+    "shielding": 1,
+    "cc": 2,
+    "burst": 1,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 2,
+    "meta_core": [
+      "Stormrazor",
+      "Hexoptics C44",
+      "Mortal Reminder"
+    ],
+    "meta_boots": "Boots of Dynamism",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Stormrazor",
+      "Boots of Dynamism",
+      "Hexoptics C44",
+      "Mortal Reminder",
+      "Rapid Firecannon",
+      "Galeforce"
+    ],
+    "meta_situational": [
+      "Lord Dominik's Regard",
+      "Guardian Angel",
+      "Serpent's Fang"
+    ]
+  },
+  "Sion": {
+    "roles": [
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 1,
+    "dps": 1,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Sunfire Aegis",
+      "Thornmail",
+      "Unending Despair"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Sunfire Aegis",
+      "Thornmail",
+      "Unending Despair",
+      "Mantle of the Twelfth Hour",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Hollow Radiance",
+      "Mantle of the Twelfth Hour",
+      "Randuin's Omen",
+      "Overgrowth",
+      "Perseverance"
+    ]
+  },
+  "Xin Zhao": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 1,
+    "meta_core": [
+      "Trinity Force",
+      "Serpent's Fang",
+      "Mortal Reminder"
+    ],
+    "meta_boots": "Boots of Dynamism",
+    "meta_final": [
+      "Trinity Force",
+      "Boots of Dynamism",
+      "Serpent's Fang",
+      "Mortal Reminder",
+      "Death's Dance",
+      "Guardian Angel",
+      "Goredrinker"
+    ],
+    "meta_situational": [
+      "Guardian Angel",
+      "Maw of Malmortius",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Zoe": {
+    "roles": [
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Lich Bane",
+      "Rabadon's Deathcap",
+      "Cryptbloom"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Lich Bane",
+      "Rabadon's Deathcap",
+      "Cryptbloom",
+      "Infinity Orb",
+      "Banshee's Veil"
+    ],
+    "meta_situational": [
+      "Banshee's Veil",
+      "Oceanid's Trident",
+      "Legend: Haste",
+      "Bone Plating"
+    ]
+  },
+  "Mel": {
+    "roles": [
+      "Mid",
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 1,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Blackfire Torch",
+      "Liandry's Torment",
+      "Infinity Orb"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Blackfire Torch",
+      "Liandry's Torment",
+      "Infinity Orb",
+      "Void Staff",
+      "Rabadon's Deathcap"
+    ],
+    "meta_situational": [
+      "Rabadon's Deathcap",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Seraphine": {
+    "roles": [
+      "Support",
+      "Mid",
+      "Dragon"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 2,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 1,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Echoes of Helia",
+      "Ardent Censer",
+      "Harmonic Echo"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Ionian Boots of Lucidity",
+      "Echoes of Helia",
+      "Ardent Censer",
+      "Harmonic Echo",
+      "Staff of Flowing Water"
+    ],
+    "meta_situational": [
+      "Staff of Flowing Water",
+      "Mikael's Blessing",
+      "Morellonomicon",
+      "Oceanid's Trident"
+    ]
+  },
+  "Thresh": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "MIXED",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 1,
+    "dps": 1,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Warmog's Armor",
+      "Radiant Virtue",
+      "Force of Nature"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Bulwark of the Mountain",
+      "Plated Steelcaps",
+      "Warmog's Armor",
+      "Radiant Virtue",
+      "Force of Nature",
+      "Frozen Heart"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Frozen Heart",
+      "Randuin's Omen",
+      "Thornmail"
+    ]
+  },
+  "Aatrox": {
+    "roles": [
+      "Baron",
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 3,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Eclipse",
+      "Death's Dance",
+      "Serylda's Grudge"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Eclipse",
+      "Death's Dance",
+      "Serylda's Grudge",
+      "Spear of Shojin",
+      "Guardian Angel",
+      "Stridebreaker"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Maw of Malmortius",
+      "Second Wind",
+      "Bone Plating"
+    ]
+  },
+  "Dr. Mundo": {
+    "roles": [
+      "Baron",
+      "Jungle"
+    ],
+    "damage_type": "MIXED",
+    "range": "melee",
+    "healing": 3,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 1,
+    "dps": 2,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Heartsteel",
+      "Unending Despair",
+      "Thornmail"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Heartsteel",
+      "Unending Despair",
+      "Thornmail",
+      "Amaranth's Twinguard",
+      "Force of Nature"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Force of Nature",
+      "Randuin's Omen"
+    ]
+  },
+  "Soraka": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 3,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 0,
+    "dps": 0,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Whispering Circlet",
+      "Ardent Censer",
+      "Harmonic Echo"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Ionian Boots of Lucidity",
+      "Diadem of Songs",
+      "Ardent Censer",
+      "Harmonic Echo",
+      "Staff of Flowing Water"
+    ],
+    "meta_situational": [
+      "Staff of Flowing Water",
+      "Mikael's Blessing"
+    ]
+  },
+  "Yuumi": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 3,
+    "shielding": 2,
+    "cc": 1,
+    "burst": 0,
+    "dps": 0,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Tear of the Goddess",
+      "Ardent Censer",
+      "Whispering Circlet"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Diadem of Songs",
+      "Ardent Censer",
+      "Ionian Boots of Lucidity",
+      "Harmonic Echo",
+      "Staff of Flowing Water"
+    ],
+    "meta_situational": [
+      "Staff of Flowing Water",
+      "Mikael's Blessing"
+    ]
+  },
+  "Lulu": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 3,
+    "cc": 2,
+    "burst": 0,
+    "dps": 0,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Ardent Censer",
+      "Harmonic Echo",
+      "Knight's Vow"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Ardent Censer",
+      "Ionian Boots of Lucidity",
+      "Harmonic Echo",
+      "Knight's Vow",
+      "Staff of Flowing Water"
+    ],
+    "meta_situational": [
+      "Staff of Flowing Water",
+      "Mikael's Blessing"
+    ]
+  },
+  "Zed": {
+    "roles": [
+      "Mid",
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Youmuu's Ghostblade",
+      "Eclipse",
+      "Serylda's Grudge"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Youmuu's Ghostblade",
+      "Ionian Boots of Lucidity",
+      "Eclipse",
+      "Serylda's Grudge",
+      "Spear of Shojin",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Guardian Angel",
+      "Serpent's Fang",
+      "Edge of Night"
+    ]
+  },
+  "Jinx": {
+    "roles": [
+      "Dragon"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 1,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 3,
+    "meta_core": [
+      "The Collector",
+      "Stormrazor",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "The Collector",
+      "Berserker's Greaves",
+      "Stormrazor",
+      "Lord Dominik's Regard",
+      "Runaan's Hurricane",
+      "Infinity Edge",
+      "Galeforce"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Infinity Edge",
+      "Mercurial Scimitar",
+      "Guardian Angel",
+      "Blade of the Ruined King"
+    ]
+  },
+  "Malphite": {
+    "roles": [
+      "Baron",
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 2,
+    "dps": 1,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Iceborn Gauntlet",
+      "Thornmail",
+      "Frozen Heart"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Iceborn Gauntlet",
+      "Thornmail",
+      "Frozen Heart",
+      "Force of Nature",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Force of Nature",
+      "Randuin's Omen",
+      "Overgrowth",
+      "Perseverance"
+    ]
+  },
+  "Yasuo": {
+    "roles": [
+      "Mid",
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 1,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 1,
+    "crit_threat": 3,
+    "meta_core": [
+      "Blade of the Ruined King",
+      "Essence Reaver",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Berserker's Greaves",
+      "Blade of the Ruined King",
+      "Essence Reaver",
+      "Lord Dominik's Regard",
+      "Bloodthirster",
+      "Guardian Angel",
+      "Galeforce"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Mercurial Scimitar",
+      "Serpent's Fang"
+    ]
+  },
+  "Alistar": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 1,
+    "dps": 0,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Zeke's Convergence",
+      "Radiant Virtue",
+      "Frozen Heart"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Bulwark of the Mountain",
+      "Plated Steelcaps",
+      "Zeke's Convergence",
+      "Radiant Virtue",
+      "Frozen Heart",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Thornmail",
+      "Randuin's Omen",
+      "Second Wind",
+      "Bone Plating"
+    ]
+  },
+  "Ahri": {
+    "roles": [
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 1,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Luden's Echo",
+      "Lich Bane",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Luden's Echo",
+      "Lich Bane",
+      "Rabadon's Deathcap",
+      "Infinity Orb",
+      "Void Staff"
+    ],
+    "meta_situational": [
+      "Infinity Orb",
+      "Oceanid's Trident",
+      "Banshee's Veil",
+      "Zhonya's Hourglass",
+      "Morellonomicon"
+    ]
+  },
+  "Akali": {
+    "roles": [
+      "Mid",
+      "Baron"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Stormsurge",
+      "Infinity Orb",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Stormsurge",
+      "Infinity Orb",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Zhonya's Hourglass"
+    ],
+    "meta_situational": [
+      "Zhonya's Hourglass",
+      "Oceanid's Trident",
+      "Banshee's Veil",
+      "Second Wind",
+      "Bone Plating"
+    ]
+  },
+  "Ambessa": {
+    "roles": [
+      "Baron",
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 1,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Eclipse",
+      "Death's Dance",
+      "Serylda's Grudge"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Eclipse",
+      "Death's Dance",
+      "Serylda's Grudge",
+      "Spear of Shojin",
+      "Guardian Angel",
+      "Goredrinker"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Maw of Malmortius",
+      "Second Wind",
+      "Bone Plating"
+    ]
+  },
+  "Blitzcrank": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 1,
+    "dps": 0,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Yordle Trap",
+      "Zeke's Convergence",
+      "Warmog's Armor"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Bulwark of the Mountain",
+      "Yordle Trap",
+      "Plated Steelcaps",
+      "Zeke's Convergence",
+      "Warmog's Armor",
+      "Frozen Heart"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Frozen Heart",
+      "Thornmail",
+      "Randuin's Omen",
+      "Second Wind",
+      "Bone Plating"
+    ]
+  },
+  "Braum": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 0,
+    "dps": 0,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Knight's Vow",
+      "Radiant Virtue",
+      "Warmog's Armor"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Bulwark of the Mountain",
+      "Plated Steelcaps",
+      "Knight's Vow",
+      "Radiant Virtue",
+      "Warmog's Armor",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Amaranth's Twinguard",
+      "Frozen Heart",
+      "Thornmail",
+      "Randuin's Omen"
+    ]
+  },
+  "Caitlyn": {
+    "roles": [
+      "Dragon"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 3,
+    "meta_core": [
+      "The Collector",
+      "Hexoptics C44",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "The Collector",
+      "Berserker's Greaves",
+      "Hexoptics C44",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Bloodthirster",
+      "Galeforce"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Mercurial Scimitar",
+      "Guardian Angel",
+      "Blade of the Ruined King"
+    ]
+  },
+  "Camille": {
+    "roles": [
+      "Baron",
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 1,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Trinity Force",
+      "Hullbreaker",
+      "Sterak's Gage"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Trinity Force",
+      "Hullbreaker",
+      "Sterak's Gage",
+      "Death's Dance",
+      "Eclipse",
+      "Goredrinker"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Eclipse",
+      "Guardian Angel",
+      "Blade of the Ruined King",
+      "Serpent's Fang"
+    ]
+  },
+  "Darius": {
+    "roles": [
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Stridebreaker",
+      "Sterak's Gage",
+      "Amaranth's Twinguard"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Stridebreaker",
+      "Sterak's Gage",
+      "Amaranth's Twinguard",
+      "Force of Nature",
+      "Randuin's Omen"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Randuin's Omen",
+      "Mortal Reminder",
+      "Guardian Angel"
+    ]
+  },
+  "Ezreal": {
+    "roles": [
+      "Dragon"
+    ],
+    "damage_type": "MIXED",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Manamune",
+      "Trinity Force",
+      "Serylda's Grudge"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "Muramana",
+      "Gluttonous Greaves",
+      "Trinity Force",
+      "Serylda's Grudge",
+      "Blade of the Ruined King",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Guardian Angel",
+      "Maw of Malmortius",
+      "Mercurial Scimitar",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Fiora": {
+    "roles": [
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Trinity Force",
+      "Eclipse",
+      "Hullbreaker"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Trinity Force",
+      "Eclipse",
+      "Hullbreaker",
+      "Death's Dance",
+      "Sterak's Gage",
+      "Goredrinker"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Sterak's Gage",
+      "Maw of Malmortius",
+      "Blade of the Ruined King",
+      "Mercurial Scimitar"
+    ]
+  },
+  "Garen": {
+    "roles": [
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 2,
+    "cc": 1,
+    "burst": 2,
+    "dps": 1,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Black Cleaver",
+      "Hullbreaker",
+      "Dead Man's Plate"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Black Cleaver",
+      "Hullbreaker",
+      "Dead Man's Plate",
+      "Force of Nature",
+      "Sterak's Gage"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Sterak's Gage",
+      "Thornmail"
+    ]
+  },
+  "Irelia": {
+    "roles": [
+      "Baron",
+      "Mid"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Blade of the Ruined King",
+      "Hullbreaker",
+      "Death's Dance"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "Blade of the Ruined King",
+      "Gluttonous Greaves",
+      "Hullbreaker",
+      "Death's Dance",
+      "Terminus",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Terminus",
+      "Mercurial Scimitar",
+      "Second Wind",
+      "Bone Plating"
+    ]
+  },
+  "Jhin": {
+    "roles": [
+      "Dragon"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 3,
+    "meta_core": [
+      "The Collector",
+      "Infinity Edge",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "The Collector",
+      "Gluttonous Greaves",
+      "Infinity Edge",
+      "Lord Dominik's Regard",
+      "Rapid Firecannon",
+      "Bloodthirster",
+      "Galeforce"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Rapid Firecannon",
+      "Bloodthirster",
+      "Guardian Angel",
+      "Mercurial Scimitar"
+    ]
+  },
+  "Katarina": {
+    "roles": [
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Infinity Orb",
+      "Stormsurge",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Infinity Orb",
+      "Stormsurge",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Zhonya's Hourglass"
+    ],
+    "meta_situational": [
+      "Zhonya's Hourglass",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Kayn": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Manamune",
+      "Youmuu's Ghostblade",
+      "Serpent's Fang"
+    ],
+    "meta_boots": "Boots of Dynamism",
+    "meta_final": [
+      "Boots of Dynamism",
+      "Muramana",
+      "Youmuu's Ghostblade",
+      "Serpent's Fang",
+      "Serylda's Grudge",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Guardian Angel",
+      "Edge of Night"
+    ]
+  },
+  "Lee Sin": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 1,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Eclipse",
+      "Sundered Sky",
+      "Death's Dance"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "Gluttonous Greaves",
+      "Eclipse",
+      "Sundered Sky",
+      "Death's Dance",
+      "Mortal Reminder",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Guardian Angel",
+      "Maw of Malmortius",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Leona": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 1,
+    "cc": 3,
+    "burst": 0,
+    "dps": 0,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Warmog's Armor",
+      "Radiant Virtue",
+      "Dawnshroud"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Bulwark of the Mountain",
+      "Plated Steelcaps",
+      "Warmog's Armor",
+      "Radiant Virtue",
+      "Dawnshroud",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Amaranth's Twinguard",
+      "Randuin's Omen",
+      "Frozen Heart",
+      "Thornmail"
+    ]
+  },
+  "Lux": {
+    "roles": [
+      "Mid",
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 3,
+    "cc": 2,
+    "burst": 3,
+    "dps": 0,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Luden's Echo",
+      "Horizon Focus",
+      "Void Staff"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Boots of Mana",
+      "Luden's Echo",
+      "Horizon Focus",
+      "Void Staff",
+      "Rabadon's Deathcap"
+    ],
+    "meta_situational": [
+      "Rabadon's Deathcap",
+      "Banshee's Veil",
+      "Oceanid's Trident",
+      "Zhonya's Hourglass"
+    ]
+  },
+  "Master Yi": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 1,
+    "crit_threat": 2,
+    "meta_core": [
+      "Kraken Slayer",
+      "Guinsoo's Rageblade",
+      "Blade of the Ruined King"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Kraken Slayer",
+      "Berserker's Greaves",
+      "Guinsoo's Rageblade",
+      "Blade of the Ruined King",
+      "Terminus",
+      "Death's Dance"
+    ],
+    "meta_situational": [
+      "Terminus",
+      "Mercurial Scimitar",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Nautilus": {
+    "roles": [
+      "Support",
+      "Jungle"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 1,
+    "dps": 0,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Warmog's Armor",
+      "Radiant Virtue",
+      "Frozen Heart"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Bulwark of the Mountain",
+      "Plated Steelcaps",
+      "Warmog's Armor",
+      "Radiant Virtue",
+      "Frozen Heart",
+      "Force of Nature"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Force of Nature",
+      "Randuin's Omen",
+      "Thornmail"
+    ]
+  },
+  "Ornn": {
+    "roles": [
+      "Baron",
+      "Support"
+    ],
+    "damage_type": "MIXED",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 1,
+    "dps": 1,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Heartsteel",
+      "Sunfire Aegis",
+      "Thornmail"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Heartsteel",
+      "Plated Steelcaps",
+      "Sunfire Aegis",
+      "Thornmail",
+      "Unending Despair",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Hollow Radiance",
+      "Amaranth's Twinguard",
+      "Randuin's Omen",
+      "Frozen Heart"
+    ]
+  },
+  "Pyke": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 3,
+    "dps": 0,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Youmuu's Ghostblade",
+      "Serpent's Fang",
+      "Edge of Night"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Ionian Boots of Lucidity",
+      "Youmuu's Ghostblade",
+      "Serpent's Fang",
+      "Edge of Night",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Guardian Angel",
+      "Mercurial Scimitar"
+    ]
+  },
+  "Sett": {
+    "roles": [
+      "Baron",
+      "Support"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 1,
+    "shielding": 3,
+    "cc": 2,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Stridebreaker",
+      "Hullbreaker",
+      "Overlord's Bloodmail"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Stridebreaker",
+      "Plated Steelcaps",
+      "Hullbreaker",
+      "Overlord's Bloodmail",
+      "Black Cleaver",
+      "Spear of Shojin",
+      "Galeforce"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Second Wind",
+      "Bone Plating"
+    ]
+  },
+  "Viego": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 1,
+    "crit_threat": 2,
+    "meta_core": [
+      "Essence Reaver",
+      "The Collector",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Berserker's Greaves",
+      "Essence Reaver",
+      "The Collector",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Bloodthirster"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Mercurial Scimitar",
+      "Guardian Angel"
+    ]
+  },
+  "Akshan": {
+    "roles": [
+      "Mid",
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 1,
+    "cc": 0,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 2,
+    "meta_core": [
+      "The Collector",
+      "Stormrazor",
+      "Infinity Edge"
+    ],
+    "meta_boots": "Boots of Dynamism",
+    "meta_final": [
+      "Boots of Dynamism",
+      "The Collector",
+      "Stormrazor",
+      "Infinity Edge",
+      "Lord Dominik's Regard",
+      "Bloodthirster",
+      "Galeforce"
+    ],
+    "meta_situational": [
+      "Lord Dominik's Regard",
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Blade of the Ruined King"
+    ]
+  },
+  "Amumu": {
+    "roles": [
+      "Jungle",
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 1,
+    "dps": 2,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Hollow Radiance",
+      "Thornmail",
+      "Amaranth's Twinguard"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Hollow Radiance",
+      "Plated Steelcaps",
+      "Thornmail",
+      "Amaranth's Twinguard",
+      "Dawnshroud",
+      "Unending Despair"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Frozen Heart",
+      "Randuin's Omen"
+    ]
+  },
+  "Annie": {
+    "roles": [
+      "Mid",
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Malignance",
+      "Hextech Rocketbelt",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Malignance",
+      "Hextech Rocketbelt",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Infinity Orb"
+    ],
+    "meta_situational": [
+      "Infinity Orb",
+      "Oceanid's Trident",
+      "Banshee's Veil",
+      "Bone Plating",
+      "Legend: Haste"
+    ]
+  },
+  "Ashe": {
+    "roles": [
+      "Dragon",
+      "Support"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 1,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 2,
+    "meta_core": [
+      "Stormrazor",
+      "Yun Tal Wildarrows",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Stormrazor",
+      "Berserker's Greaves",
+      "Yun Tal Wildarrows",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Bloodthirster",
+      "Galeforce"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Blade of the Ruined King"
+    ]
+  },
+  "Aurelion Sol": {
+    "roles": [
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Rylai's Crystal Scepter",
+      "Liandry's Torment",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Rylai's Crystal Scepter",
+      "Liandry's Torment",
+      "Rabadon's Deathcap",
+      "Cryptbloom",
+      "Banshee's Veil"
+    ],
+    "meta_situational": [
+      "Banshee's Veil",
+      "Oceanid's Trident",
+      "Zhonya's Hourglass",
+      "Morellonomicon",
+      "Legend: Haste",
+      "Bone Plating"
+    ]
+  },
+  "Brand": {
+    "roles": [
+      "Mid",
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Blackfire Torch",
+      "Liandry's Torment",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Blackfire Torch",
+      "Liandry's Torment",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Malignance"
+    ],
+    "meta_situational": [
+      "Malignance",
+      "Oceanid's Trident",
+      "Banshee's Veil",
+      "Zhonya's Hourglass"
+    ]
+  },
+  "Corki": {
+    "roles": [
+      "Mid",
+      "Dragon"
+    ],
+    "damage_type": "MIXED",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 2,
+    "meta_core": [
+      "Essence Reaver",
+      "Stormrazor",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "Gluttonous Greaves",
+      "Essence Reaver",
+      "Stormrazor",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Bloodthirster"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Guardian Angel",
+      "Mercurial Scimitar"
+    ]
+  },
+  "Diana": {
+    "roles": [
+      "Mid",
+      "Jungle"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Lich Bane",
+      "Infinity Orb",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Lich Bane",
+      "Infinity Orb",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Banshee's Veil"
+    ],
+    "meta_situational": [
+      "Banshee's Veil",
+      "Oceanid's Trident",
+      "Zhonya's Hourglass",
+      "Absolute Focus",
+      "Bone Plating",
+      "Second Wind"
+    ]
+  },
+  "Draven": {
+    "roles": [
+      "Dragon"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 1,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 3,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 3,
+    "meta_core": [
+      "The Collector",
+      "Essence Reaver",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "The Collector",
+      "Gluttonous Greaves",
+      "Essence Reaver",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Bloodthirster"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Mercurial Scimitar",
+      "Guardian Angel",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Ekko": {
+    "roles": [
+      "Mid",
+      "Jungle"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Dusk and Dawn",
+      "Nashor's Tooth",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Dusk and Dawn",
+      "Nashor's Tooth",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Infinity Orb"
+    ],
+    "meta_situational": [
+      "Infinity Orb",
+      "Oceanid's Trident",
+      "Banshee's Veil",
+      "Zhonya's Hourglass",
+      "Absolute Focus",
+      "Second Wind"
+    ]
+  },
+  "Evelynn": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 1,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Lich Bane",
+      "Stormsurge",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Lich Bane",
+      "Stormsurge",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Infinity Orb"
+    ],
+    "meta_situational": [
+      "Infinity Orb",
+      "Oceanid's Trident",
+      "Banshee's Veil",
+      "Zhonya's Hourglass"
+    ]
+  },
+  "Fiddlesticks": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 3,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Hextech Rocketbelt",
+      "Malignance",
+      "Liandry's Torment"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Hextech Rocketbelt",
+      "Malignance",
+      "Liandry's Torment",
+      "Bloodletter's Curse",
+      "Infinity Orb"
+    ],
+    "meta_situational": [
+      "Infinity Orb",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Fizz": {
+    "roles": [
+      "Mid",
+      "Jungle"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Lich Bane",
+      "Rabadon's Deathcap",
+      "Infinity Orb"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Lich Bane",
+      "Rabadon's Deathcap",
+      "Infinity Orb",
+      "Void Staff",
+      "Zhonya's Hourglass"
+    ],
+    "meta_situational": [
+      "Oceanid's Trident",
+      "Absolute Focus",
+      "Bone Plating"
+    ]
+  },
+  "Gragas": {
+    "roles": [
+      "Baron",
+      "Jungle",
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 2,
+    "dps": 1,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Lich Bane",
+      "Infinity Orb",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Lich Bane",
+      "Infinity Orb",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Zhonya's Hourglass"
+    ],
+    "meta_situational": [
+      "Zhonya's Hourglass",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Graves": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 2,
+    "crit_threat": 2,
+    "meta_core": [
+      "The Collector",
+      "Galeforce",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "Gluttonous Greaves",
+      "The Collector",
+      "Galeforce",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Bloodthirster"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Serpent's Fang"
+    ]
+  },
+  "Gwen": {
+    "roles": [
+      "Baron",
+      "Jungle"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Dusk and Dawn",
+      "Riftmaker",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Dusk and Dawn",
+      "Riftmaker",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Zhonya's Hourglass"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Zhonya's Hourglass",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Hecarim": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Manamune",
+      "Black Cleaver",
+      "Death's Dance"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Muramana",
+      "Ionian Boots of Lucidity",
+      "Black Cleaver",
+      "Death's Dance",
+      "Spear of Shojin",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Guardian Angel",
+      "Serpent's Fang",
+      "Mercurial Scimitar"
+    ]
+  },
+  "Heimerdinger": {
+    "roles": [
+      "Mid",
+      "Baron"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Malignance",
+      "Stormsurge",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Malignance",
+      "Stormsurge",
+      "Rabadon's Deathcap",
+      "Infinity Orb",
+      "Zhonya's Hourglass"
+    ],
+    "meta_situational": [
+      "Zhonya's Hourglass",
+      "Oceanid's Trident",
+      "Banshee's Veil",
+      "Void Staff"
+    ]
+  },
+  "Janna": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 2,
+    "shielding": 3,
+    "cc": 3,
+    "burst": 0,
+    "dps": 0,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Ardent Censer",
+      "Harmonic Echo",
+      "Knight's Vow"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Ardent Censer",
+      "Ionian Boots of Lucidity",
+      "Harmonic Echo",
+      "Knight's Vow",
+      "Staff of Flowing Water"
+    ],
+    "meta_situational": [
+      "Staff of Flowing Water",
+      "Mikael's Blessing"
+    ]
+  },
+  "Jarvan IV": {
+    "roles": [
+      "Jungle",
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 2,
+    "dps": 1,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Trinity Force",
+      "Radiant Virtue",
+      "Force of Nature"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Trinity Force",
+      "Plated Steelcaps",
+      "Radiant Virtue",
+      "Force of Nature",
+      "Zeke's Convergence",
+      "Frozen Heart",
+      "Goredrinker"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Frozen Heart",
+      "Thornmail",
+      "Randuin's Omen"
+    ]
+  },
+  "Jax": {
+    "roles": [
+      "Baron",
+      "Jungle"
+    ],
+    "damage_type": "MIXED",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Dusk and Dawn",
+      "Blade of the Ruined King",
+      "Hullbreaker"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Dusk and Dawn",
+      "Blade of the Ruined King",
+      "Hullbreaker",
+      "Zhonya's Hourglass",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Amaranth's Twinguard",
+      "Frozen Heart",
+      "Randuin's Omen",
+      "Oceanid's Trident"
+    ]
+  },
+  "Jayce": {
+    "roles": [
+      "Baron",
+      "Mid"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Youmuu's Ghostblade",
+      "Serpent's Fang",
+      "Serylda's Grudge"
+    ],
+    "meta_boots": "Boots of Dynamism",
+    "meta_final": [
+      "Youmuu's Ghostblade",
+      "Boots of Dynamism",
+      "Serpent's Fang",
+      "Serylda's Grudge",
+      "Edge of Night",
+      "Guardian Angel"
+    ],
+    "meta_situational": []
+  },
+  "Kalista": {
+    "roles": [
+      "Dragon"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 1,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 2,
+    "meta_core": [
+      "Guinsoo's Rageblade",
+      "Blade of the Ruined King",
+      "Runaan's Hurricane"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Berserker's Greaves",
+      "Guinsoo's Rageblade",
+      "Blade of the Ruined King",
+      "Runaan's Hurricane",
+      "Terminus",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Amaranth's Twinguard",
+      "Mercurial Scimitar",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Karma": {
+    "roles": [
+      "Support",
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 3,
+    "cc": 2,
+    "burst": 2,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Echoes of Helia",
+      "Ardent Censer",
+      "Harmonic Echo"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Ionian Boots of Lucidity",
+      "Echoes of Helia",
+      "Ardent Censer",
+      "Harmonic Echo",
+      "Knight's Vow"
+    ],
+    "meta_situational": [
+      "Knight's Vow",
+      "Mikael's Blessing"
+    ]
+  },
+  "Kassadin": {
+    "roles": [
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 1,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Rod of Ages",
+      "Archangel's Staff",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Rod of Ages",
+      "Seraph's Embrace",
+      "Rabadon's Deathcap",
+      "Malignance",
+      "Zhonya's Hourglass"
+    ],
+    "meta_situational": [
+      "Zhonya's Hourglass",
+      "Oceanid's Trident",
+      "Void Staff",
+      "Banshee's Veil"
+    ]
+  },
+  "Kayle": {
+    "roles": [
+      "Baron",
+      "Mid"
+    ],
+    "damage_type": "MIXED",
+    "range": "ranged",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Nashor's Tooth",
+      "Dusk and Dawn",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Nashor's Tooth",
+      "Dusk and Dawn",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Infinity Orb"
+    ],
+    "meta_situational": [
+      "Infinity Orb",
+      "Oceanid's Trident",
+      "Banshee's Veil",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Kennen": {
+    "roles": [
+      "Baron",
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Stormsurge",
+      "Hextech Rocketbelt",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Stormsurge",
+      "Hextech Rocketbelt",
+      "Rabadon's Deathcap",
+      "Infinity Orb",
+      "Void Staff"
+    ],
+    "meta_situational": [
+      "Infinity Orb",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Kha'Zix": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 1,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Youmuu's Ghostblade",
+      "Serpent's Fang",
+      "Serylda's Grudge"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "Gluttonous Greaves",
+      "Youmuu's Ghostblade",
+      "Serpent's Fang",
+      "Serylda's Grudge",
+      "Eclipse",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Eclipse",
+      "Edge of Night"
+    ]
+  },
+  "Kindred": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 3,
+    "meta_core": [
+      "Essence Reaver",
+      "Stormrazor",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Berserker's Greaves",
+      "Essence Reaver",
+      "Stormrazor",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Blade of the Ruined King",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Lillia": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Liandry's Torment",
+      "Rabadon's Deathcap",
+      "Riftmaker"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Liandry's Torment",
+      "Rabadon's Deathcap",
+      "Riftmaker",
+      "Bloodletter's Curse",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Amaranth's Twinguard",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Lissandra": {
+    "roles": [
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 1,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Malignance",
+      "Stormsurge",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Malignance",
+      "Stormsurge",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Infinity Orb"
+    ],
+    "meta_situational": [
+      "Infinity Orb",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Lucian": {
+    "roles": [
+      "Dragon",
+      "Mid"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 3,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 3,
+    "meta_core": [
+      "Essence Reaver",
+      "Stormrazor",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "Essence Reaver",
+      "Gluttonous Greaves",
+      "Stormrazor",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Bloodthirster",
+      "Galeforce"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Maokai": {
+    "roles": [
+      "Jungle",
+      "Support",
+      "Baron"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 1,
+    "dps": 1,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Warmog's Armor",
+      "Thornmail",
+      "Force of Nature"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Bulwark of the Mountain",
+      "Plated Steelcaps",
+      "Warmog's Armor",
+      "Thornmail",
+      "Force of Nature",
+      "Frozen Heart"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Frozen Heart",
+      "Randuin's Omen"
+    ]
+  },
+  "Milio": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 3,
+    "shielding": 2,
+    "cc": 1,
+    "burst": 0,
+    "dps": 0,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Ardent Censer",
+      "Harmonic Echo",
+      "Knight's Vow"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Bulwark of the Mountain",
+      "Ardent Censer",
+      "Ionian Boots of Lucidity",
+      "Harmonic Echo",
+      "Knight's Vow",
+      "Staff of Flowing Water"
+    ],
+    "meta_situational": [
+      "Staff of Flowing Water",
+      "Mikael's Blessing"
+    ]
+  },
+  "Miss Fortune": {
+    "roles": [
+      "Dragon"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 2,
+    "meta_core": [
+      "The Collector",
+      "Essence Reaver",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Boots of Dynamism",
+    "meta_final": [
+      "The Collector",
+      "Boots of Dynamism",
+      "Essence Reaver",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Bloodthirster"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Mordekaiser": {
+    "roles": [
+      "Baron",
+      "Jungle"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Riftmaker",
+      "Hextech Rocketbelt",
+      "Void Staff"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Riftmaker",
+      "Hextech Rocketbelt",
+      "Void Staff",
+      "Rabadon's Deathcap",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Rabadon's Deathcap",
+      "Oceanid's Trident",
+      "Thornmail",
+      "Randuin's Omen"
+    ]
+  },
+  "Morgana": {
+    "roles": [
+      "Support",
+      "Mid",
+      "Jungle"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 1,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 2,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Liandry's Torment",
+      "Rylai's Crystal Scepter",
+      "Blackfire Torch"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Boots of Mana",
+      "Liandry's Torment",
+      "Rylai's Crystal Scepter",
+      "Blackfire Torch",
+      "Zhonya's Hourglass"
+    ],
+    "meta_situational": [
+      "Zhonya's Hourglass",
+      "Oceanid's Trident",
+      "Bloodletter's Curse",
+      "Morellonomicon",
+      "Rabadon's Deathcap"
+    ]
+  },
+  "Nami": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 3,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 1,
+    "dps": 0,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Tear of the Goddess",
+      "Echoes of Helia",
+      "Whispering Circlet"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Diadem of Songs",
+      "Ionian Boots of Lucidity",
+      "Echoes of Helia",
+      "Ardent Censer",
+      "Harmonic Echo"
+    ],
+    "meta_situational": [
+      "Harmonic Echo",
+      "Mikael's Blessing"
+    ]
+  },
+  "Nasus": {
+    "roles": [
+      "Baron",
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Trinity Force",
+      "Sundered Sky",
+      "Serylda's Grudge"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Ionian Boots of Lucidity",
+      "Trinity Force",
+      "Sundered Sky",
+      "Serylda's Grudge",
+      "Amaranth's Twinguard",
+      "Unending Despair"
+    ],
+    "meta_situational": [
+      "Unending Despair",
+      "Randuin's Omen",
+      "Thornmail",
+      "Frozen Heart"
+    ]
+  },
+  "Nilah": {
+    "roles": [
+      "Dragon",
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 1,
+    "cc": 1,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 1,
+    "crit_threat": 3,
+    "meta_core": [
+      "Essence Reaver",
+      "The Collector",
+      "Infinity Edge"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "Gluttonous Greaves",
+      "Essence Reaver",
+      "The Collector",
+      "Infinity Edge",
+      "Lord Dominik's Regard",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Lord Dominik's Regard",
+      "Mortal Reminder",
+      "Guardian Angel",
+      "Mercurial Scimitar"
+    ]
+  },
+  "Nunu & Willump": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 1,
+    "cc": 3,
+    "burst": 1,
+    "dps": 1,
+    "tankiness": 3,
+    "crit_threat": 0
+  },
+  "Olaf": {
+    "roles": [
+      "Jungle",
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 1,
+    "cc": 0,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Trinity Force",
+      "Zeke's Convergence",
+      "Death's Dance"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Trinity Force",
+      "Plated Steelcaps",
+      "Zeke's Convergence",
+      "Death's Dance",
+      "Sterak's Gage",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Amaranth's Twinguard",
+      "Randuin's Omen",
+      "Mortal Reminder"
+    ]
+  },
+  "Orianna": {
+    "roles": [
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Archangel's Staff",
+      "Blackfire Torch",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Seraph's Embrace",
+      "Blackfire Torch",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Infinity Orb"
+    ],
+    "meta_situational": [
+      "Infinity Orb",
+      "Oceanid's Trident",
+      "Banshee's Veil",
+      "Zhonya's Hourglass",
+      "Liandry's Torment"
+    ]
+  },
+  "Pantheon": {
+    "roles": [
+      "Baron",
+      "Jungle",
+      "Mid",
+      "Support"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Duskblade of Draktharr",
+      "Blade of the Ruined King",
+      "Serylda's Grudge"
+    ],
+    "meta_boots": "Boots of Dynamism",
+    "meta_final": [
+      "Boots of Dynamism",
+      "Duskblade of Draktharr",
+      "Blade of the Ruined King",
+      "Serylda's Grudge",
+      "Edge of Night",
+      "Guardian Angel",
+      "Galeforce"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Edge of Night",
+      "Serpent's Fang"
+    ]
+  },
+  "Rakan": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 1,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 1,
+    "dps": 0,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Imperial Mandate",
+      "Zeke's Convergence",
+      "Warmog's Armor"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Bulwark of the Mountain",
+      "Ionian Boots of Lucidity",
+      "Imperial Mandate",
+      "Zeke's Convergence",
+      "Warmog's Armor",
+      "Hextech Rocketbelt"
+    ],
+    "meta_situational": [
+      "Hextech Rocketbelt",
+      "Morellonomicon",
+      "Oceanid's Trident",
+      "Banshee's Veil",
+      "Randuin's Omen"
+    ]
+  },
+  "Rammus": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 0,
+    "dps": 1,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Thornmail",
+      "Iceborn Gauntlet",
+      "Amaranth's Twinguard"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Thornmail",
+      "Iceborn Gauntlet",
+      "Amaranth's Twinguard",
+      "Dawnshroud",
+      "Force of Nature"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Force of Nature",
+      "Randuin's Omen",
+      "Frozen Heart",
+      "Overgrowth",
+      "Perseverance"
+    ]
+  },
+  "Renekton": {
+    "roles": [
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Blade of the Ruined King",
+      "Hullbreaker",
+      "Mortal Reminder"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Blade of the Ruined King",
+      "Hullbreaker",
+      "Mortal Reminder",
+      "Sterak's Gage",
+      "Guardian Angel",
+      "Goredrinker"
+    ],
+    "meta_situational": [
+      "Mercury's Treads"
+    ]
+  },
+  "Rengar": {
+    "roles": [
+      "Jungle",
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 1,
+    "crit_threat": 2,
+    "meta_core": [
+      "Essence Reaver",
+      "The Collector",
+      "Infinity Edge"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "Gluttonous Greaves",
+      "Essence Reaver",
+      "The Collector",
+      "Infinity Edge",
+      "Lord Dominik's Regard",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Lord Dominik's Regard",
+      "Mortal Reminder",
+      "Guardian Angel",
+      "Blade of the Ruined King",
+      "Serpent's Fang"
+    ]
+  },
+  "Riven": {
+    "roles": [
+      "Baron",
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 1,
+    "crit_threat": 0,
+    "meta_core": [
+      "Eclipse",
+      "Sundered Sky",
+      "Death's Dance"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Eclipse",
+      "Sundered Sky",
+      "Death's Dance",
+      "Serylda's Grudge",
+      "Guardian Angel",
+      "Goredrinker"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Serylda's Grudge",
+      "Mortal Reminder",
+      "Guardian Angel",
+      "Maw of Malmortius",
+      "Mercurial Scimitar"
+    ]
+  },
+  "Samira": {
+    "roles": [
+      "Dragon"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 2,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 3,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 3,
+    "meta_core": [
+      "The Collector",
+      "Infinity Edge",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "The Collector",
+      "Gluttonous Greaves",
+      "Infinity Edge",
+      "Lord Dominik's Regard",
+      "Bloodthirster",
+      "Immortal Shieldbow"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Mercurial Scimitar",
+      "Guardian Angel",
+      "Legend: Bloodline",
+      "Cut Down"
+    ]
+  },
+  "Shen": {
+    "roles": [
+      "Baron",
+      "Support"
+    ],
+    "damage_type": "MIXED",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 3,
+    "cc": 2,
+    "burst": 1,
+    "dps": 1,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Heartsteel",
+      "Sunfire Aegis",
+      "Thornmail"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Heartsteel",
+      "Plated Steelcaps",
+      "Sunfire Aegis",
+      "Thornmail",
+      "Unending Despair",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Hollow Radiance",
+      "Amaranth's Twinguard",
+      "Randuin's Omen",
+      "Overgrowth",
+      "Perseverance"
+    ]
+  },
+  "Shyvana": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "MIXED",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Trinity Force",
+      "Blade of the Ruined King",
+      "Death's Dance"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Berserker's Greaves",
+      "Trinity Force",
+      "Blade of the Ruined King",
+      "Death's Dance",
+      "Force of Nature",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Force of Nature",
+      "Randuin's Omen",
+      "Thornmail",
+      "Overgrowth",
+      "Perseverance"
+    ]
+  },
+  "Singed": {
+    "roles": [
+      "Baron"
+    ],
+    "damage_type": "AP",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 0,
+    "dps": 2,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Liandry's Torment",
+      "Dead Man's Plate",
+      "Rylai's Crystal Scepter"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Liandry's Torment",
+      "Dead Man's Plate",
+      "Rylai's Crystal Scepter",
+      "Force of Nature",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Amaranth's Twinguard",
+      "Oceanid's Trident",
+      "Banshee's Veil",
+      "Bone Plating",
+      "Second Wind"
+    ]
+  },
+  "Sivir": {
+    "roles": [
+      "Dragon"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 1,
+    "cc": 0,
+    "burst": 1,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 3,
+    "meta_core": [
+      "The Collector",
+      "Navori Quickblades",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "The Collector",
+      "Gluttonous Greaves",
+      "Navori Quickblades",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Bloodthirster"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Blade of the Ruined King"
+    ]
+  },
+  "Sona": {
+    "roles": [
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 3,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 0,
+    "dps": 0,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Tear of the Goddess",
+      "Echoes of Helia",
+      "Whispering Circlet"
+    ],
+    "meta_boots": "Ionian Boots of Lucidity",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Ionian Boots of Lucidity",
+      "Diadem of Songs",
+      "Echoes of Helia",
+      "Ardent Censer",
+      "Harmonic Echo"
+    ],
+    "meta_situational": [
+      "Harmonic Echo",
+      "Mikael's Blessing"
+    ]
+  },
+  "Swain": {
+    "roles": [
+      "Mid",
+      "Support",
+      "Baron"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 3,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 1,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Malignance",
+      "Liandry's Torment",
+      "Bloodletter's Curse"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Malignance",
+      "Liandry's Torment",
+      "Bloodletter's Curse",
+      "Rabadon's Deathcap",
+      "Zhonya's Hourglass"
+    ],
+    "meta_situational": []
+  },
+  "Syndra": {
+    "roles": [
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Stormsurge",
+      "Infinity Orb",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Stormsurge",
+      "Infinity Orb",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Banshee's Veil"
+    ],
+    "meta_situational": [
+      "Banshee's Veil",
+      "Oceanid's Trident"
+    ]
+  },
+  "Talon": {
+    "roles": [
+      "Jungle",
+      "Mid"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Youmuu's Ghostblade",
+      "Serpent's Fang",
+      "Serylda's Grudge"
+    ],
+    "meta_boots": "Gluttonous Greaves",
+    "meta_final": [
+      "Gluttonous Greaves",
+      "Youmuu's Ghostblade",
+      "Serpent's Fang",
+      "Serylda's Grudge",
+      "Edge of Night",
+      "Guardian Angel"
+    ],
+    "meta_situational": []
+  },
+  "Teemo": {
+    "roles": [
+      "Baron",
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Liandry's Torment",
+      "Nashor's Tooth",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Liandry's Torment",
+      "Nashor's Tooth",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Banshee's Veil"
+    ],
+    "meta_situational": [
+      "Banshee's Veil",
+      "Oceanid's Trident"
+    ]
+  },
+  "Tristana": {
+    "roles": [
+      "Dragon",
+      "Mid"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 3,
+    "meta_core": [
+      "Stormrazor",
+      "Yun Tal Wildarrows",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Stormrazor",
+      "Berserker's Greaves",
+      "Yun Tal Wildarrows",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Bloodthirster"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Blade of the Ruined King"
+    ]
+  },
+  "Twisted Fate": {
+    "roles": [
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Nashor's Tooth",
+      "Lich Bane",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Nashor's Tooth",
+      "Lich Bane",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Rapid Firecannon"
+    ],
+    "meta_situational": [
+      "Rapid Firecannon",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Twitch": {
+    "roles": [
+      "Dragon",
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 3,
+    "meta_core": [
+      "The Collector",
+      "Fiendhunter Bolts",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "The Collector",
+      "Berserker's Greaves",
+      "Fiendhunter Bolts",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Runaan's Hurricane"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Runaan's Hurricane",
+      "Mercurial Scimitar",
+      "Guardian Angel",
+      "Blade of the Ruined King"
+    ]
+  },
+  "Urgot": {
+    "roles": [
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 3,
+    "crit_threat": 0,
+    "meta_core": [
+      "Black Cleaver",
+      "Thornmail",
+      "Gargoyle Stoneplate"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Plated Steelcaps",
+      "Black Cleaver",
+      "Thornmail",
+      "Gargoyle Stoneplate",
+      "Amaranth's Twinguard",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Guardian Angel",
+      "Randuin's Omen"
+    ]
+  },
+  "Varus": {
+    "roles": [
+      "Dragon",
+      "Mid"
+    ],
+    "damage_type": "MIXED",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 1,
+    "meta_core": [
+      "Blade of the Ruined King",
+      "Guinsoo's Rageblade",
+      "Terminus"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Blade of the Ruined King",
+      "Berserker's Greaves",
+      "Guinsoo's Rageblade",
+      "Terminus",
+      "Runaan's Hurricane",
+      "Amaranth's Twinguard",
+      "Galeforce"
+    ],
+    "meta_situational": [
+      "Amaranth's Twinguard",
+      "Mercurial Scimitar",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Vayne": {
+    "roles": [
+      "Dragon",
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 1,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 2,
+    "meta_core": [
+      "Kraken Slayer",
+      "Guinsoo's Rageblade",
+      "Blade of the Ruined King"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Kraken Slayer",
+      "Berserker's Greaves",
+      "Guinsoo's Rageblade",
+      "Blade of the Ruined King",
+      "Terminus",
+      "Amaranth's Twinguard"
+    ],
+    "meta_situational": [
+      "Amaranth's Twinguard",
+      "Mercurial Scimitar",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Veigar": {
+    "roles": [
+      "Mid",
+      "Support"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Stormsurge",
+      "Cryptbloom",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Stormsurge",
+      "Cryptbloom",
+      "Rabadon's Deathcap",
+      "Infinity Orb",
+      "Banshee's Veil"
+    ],
+    "meta_situational": [
+      "Banshee's Veil",
+      "Oceanid's Trident"
+    ]
+  },
+  "Vex": {
+    "roles": [
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 3,
+    "dps": 1,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Stormsurge",
+      "Infinity Orb",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Stormsurge",
+      "Infinity Orb",
+      "Rabadon's Deathcap",
+      "Cryptbloom",
+      "Zhonya's Hourglass"
+    ],
+    "meta_situational": [
+      "Zhonya's Hourglass",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Vi": {
+    "roles": [
+      "Jungle"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 0,
+    "shielding": 2,
+    "cc": 3,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Trinity Force",
+      "Sundered Sky",
+      "Death's Dance"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Trinity Force",
+      "Plated Steelcaps",
+      "Sundered Sky",
+      "Death's Dance",
+      "Mortal Reminder",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Mercury's Treads"
+    ]
+  },
+  "Viktor": {
+    "roles": [
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 1,
+    "cc": 2,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Stormsurge",
+      "Lich Bane",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Stormsurge",
+      "Lich Bane",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Infinity Orb"
+    ],
+    "meta_situational": [
+      "Infinity Orb",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Vladimir": {
+    "roles": [
+      "Mid",
+      "Baron"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 3,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Stormsurge",
+      "Infinity Orb",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Stormsurge",
+      "Infinity Orb",
+      "Rabadon's Deathcap",
+      "Void Staff",
+      "Cosmic Drive"
+    ],
+    "meta_situational": [
+      "Cosmic Drive",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Warwick": {
+    "roles": [
+      "Jungle",
+      "Baron"
+    ],
+    "damage_type": "MIXED",
+    "range": "melee",
+    "healing": 3,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Kraken Slayer",
+      "Blade of the Ruined King",
+      "Dusk and Dawn"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Berserker's Greaves",
+      "Kraken Slayer",
+      "Blade of the Ruined King",
+      "Dusk and Dawn",
+      "Terminus",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Serpent's Fang"
+    ]
+  },
+  "Wukong": {
+    "roles": [
+      "Jungle",
+      "Baron"
+    ],
+    "damage_type": "AD",
+    "range": "melee",
+    "healing": 1,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 2,
+    "crit_threat": 0,
+    "meta_core": [
+      "Trinity Force",
+      "Sundered Sky",
+      "Black Cleaver"
+    ],
+    "meta_boots": "Plated Steelcaps",
+    "meta_final": [
+      "Trinity Force",
+      "Plated Steelcaps",
+      "Sundered Sky",
+      "Black Cleaver",
+      "Sterak's Gage",
+      "Amaranth's Twinguard",
+      "Stridebreaker"
+    ],
+    "meta_situational": [
+      "Mercury's Treads",
+      "Sterak's Gage",
+      "Thornmail",
+      "Hollow Radiance",
+      "Sunfire Aegis"
+    ]
+  },
+  "Xayah": {
+    "roles": [
+      "Dragon"
+    ],
+    "damage_type": "AD",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 2,
+    "burst": 2,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 3,
+    "meta_core": [
+      "Essence Reaver",
+      "Yun Tal Wildarrows",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Essence Reaver",
+      "Berserker's Greaves",
+      "Yun Tal Wildarrows",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Bloodthirster",
+      "Galeforce"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Yone": {
+    "roles": [
+      "Baron",
+      "Mid",
+      "Jungle"
+    ],
+    "damage_type": "MIXED",
+    "range": "melee",
+    "healing": 1,
+    "shielding": 2,
+    "cc": 2,
+    "burst": 3,
+    "dps": 3,
+    "tankiness": 1,
+    "crit_threat": 3,
+    "meta_core": [
+      "Blade of the Ruined King",
+      "Essence Reaver",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Berserker's Greaves",
+      "Blade of the Ruined King",
+      "Essence Reaver",
+      "Lord Dominik's Regard",
+      "Navori Quickblades",
+      "Guardian Angel"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Navori Quickblades",
+      "Mercurial Scimitar",
+      "Serpent's Fang"
+    ]
+  },
+  "Zeri": {
+    "roles": [
+      "Dragon"
+    ],
+    "damage_type": "MIXED",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 0,
+    "burst": 1,
+    "dps": 3,
+    "tankiness": 0,
+    "crit_threat": 3,
+    "meta_core": [
+      "Essence Reaver",
+      "Yun Tal Wildarrows",
+      "Lord Dominik's Regard"
+    ],
+    "meta_boots": "Berserker's Greaves",
+    "meta_final": [
+      "Essence Reaver",
+      "Berserker's Greaves",
+      "Yun Tal Wildarrows",
+      "Lord Dominik's Regard",
+      "Infinity Edge",
+      "Bloodthirster"
+    ],
+    "meta_situational": [
+      "Mortal Reminder",
+      "Bloodthirster",
+      "Guardian Angel",
+      "Mercurial Scimitar",
+      "Cut Down",
+      "Coup de Grace"
+    ]
+  },
+  "Ziggs": {
+    "roles": [
+      "Mid",
+      "Dragon"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 1,
+    "burst": 3,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Blackfire Torch",
+      "Horizon Focus",
+      "Rabadon's Deathcap"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Boots of Mana",
+      "Blackfire Torch",
+      "Horizon Focus",
+      "Rabadon's Deathcap",
+      "Cryptbloom",
+      "Liandry's Torment"
+    ],
+    "meta_situational": [
+      "Liandry's Torment",
+      "Oceanid's Trident",
+      "Banshee's Veil"
+    ]
+  },
+  "Zyra": {
+    "roles": [
+      "Support",
+      "Mid"
+    ],
+    "damage_type": "AP",
+    "range": "ranged",
+    "healing": 0,
+    "shielding": 0,
+    "cc": 3,
+    "burst": 2,
+    "dps": 2,
+    "tankiness": 0,
+    "crit_threat": 0,
+    "meta_core": [
+      "Liandry's Torment",
+      "Rylai's Crystal Scepter",
+      "Cryptbloom"
+    ],
+    "meta_boots": "Boots of Mana",
+    "meta_final": [
+      "Black Mist Scythe",
+      "Boots of Mana",
+      "Liandry's Torment",
+      "Rylai's Crystal Scepter",
+      "Cryptbloom",
+      "Banshee's Veil"
+    ],
+    "meta_situational": [
+      "Banshee's Veil",
+      "Oceanid's Trident",
+      "Morellonomicon",
+      "Rabadon's Deathcap"
+    ]
+  }
+}
